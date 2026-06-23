@@ -22,6 +22,7 @@ class ChatScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       // ── AppBar ─────────────────────────────────────────────────────────────
+      
       appBar: AppBar(
         // Display the contact's name passed in from the previous screen
         title: Text(contactName),
@@ -64,7 +65,7 @@ class ChatScreen extends StatelessWidget {
         message.isSentByMe ? CrossAxisAlignment.end : CrossAxisAlignment.start;
 
     // Blue for "me", grey for the other person
-    final bubbleColor = message.isSentByMe ? Colors.blue[100] : Colors.grey[200];
+    final bubbleColor = message.isSentByMe ? const Color.fromARGB(255, 236, 187, 251) : const Color.fromARGB(255, 238, 238, 238);
 
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 4),
@@ -98,8 +99,8 @@ class ChatScreen extends StatelessWidget {
     return Container(
       // A light border on top to visually separate the input from messages
       decoration: BoxDecoration(
-        color: Colors.white,
-        border: Border(top: BorderSide(color: Colors.grey.shade300)),
+        color: const Color.fromARGB(255, 0, 0, 0),
+        border: Border(top: BorderSide(color: const Color.fromARGB(255, 192, 12, 210))),
       ),
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
       child: Row(
@@ -127,7 +128,7 @@ class ChatScreen extends StatelessWidget {
           // onPressed is empty (no functionality) – a student assignment!
           IconButton(
             icon: const Icon(Icons.send),
-            color: Colors.blue,
+            color: const Color.fromARGB(255, 121, 93, 187),
             onPressed: () {
               // TODO: Students – add send functionality here!
               // Hint: You'll need to convert this to a StatefulWidget

@@ -19,8 +19,9 @@ class HomeScreen extends StatelessWidget {
     // Scaffold provides the basic visual structure: AppBar + body area.
     return Scaffold(
       // ── AppBar ─────────────────────────────────────────────────────────────
+       backgroundColor:Color.fromARGB(255, 170, 81, 163),
       appBar: AppBar(
-        title: const Text('Flutter Chat App'),
+        title: const Text('Instagram'),
       ),
 
       // ── Body ───────────────────────────────────────────────────────────────
@@ -33,18 +34,18 @@ class HomeScreen extends StatelessWidget {
           children: [
             // ── Welcome icon ───────────────────────────────────────────────
             const Icon(
-              Icons.chat_bubble_outline,
+              Icons.bubble_chart,
               size: 80,
-              color: Colors.blueGrey,
+              color: Color.fromARGB(255, 89, 206, 134),
             ),
 
             const SizedBox(height: 24), // Empty space between widgets
 
             // ── Welcome text ───────────────────────────────────────────────
             const Text(
-              'Welcome to Flutter Chat!',
+              'Welcome to Instagram!',
               style: TextStyle(
-                fontSize: 22,
+                fontSize: 24,
                 fontWeight: FontWeight.bold,
               ),
             ),
@@ -53,7 +54,7 @@ class HomeScreen extends StatelessWidget {
 
             const Text(
               'Tap the button below to see your messages.',
-              style: TextStyle(fontSize: 14, color: Colors.grey),
+              style: TextStyle(fontSize: 14, color: Color.fromARGB(255, 158, 158, 158)),
               textAlign: TextAlign.center,
             ),
 

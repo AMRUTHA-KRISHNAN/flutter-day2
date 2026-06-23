@@ -19,6 +19,7 @@ class MessagesScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       // ── AppBar ─────────────────────────────────────────────────────────────
+     
       appBar: AppBar(
         title: const Text('Messages'),
       ),
